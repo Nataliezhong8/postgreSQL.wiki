@@ -3,7 +3,9 @@ Two unknown literals are resolved to text by default, allowing the || operator t
 name of the character data type) to match the target column type. 
 
 `select n'233' as num;  //bpchar type
+
 select '233'::bpchar as num;   //bpchar type
+
 select '233' as num;   //text`
 
 VARCHAR(n) varchar 指定了最大长度，变长字符串，不足定义长度的部分不补齐。
