@@ -1,6 +1,7 @@
 **bpchar**
 Two unknown literals are resolved to text by default, allowing the || operator to be resolved as text concatenation. Then the text result of the operator is converted to bpchar (“blank-padded char”, the internal 
 name of the character data type) to match the target column type. 
+
 `select n'233' as num;  //bpchar type
 select '233'::bpchar as num;   //bpchar type
 select '233' as num;   //text`
